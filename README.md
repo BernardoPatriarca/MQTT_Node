@@ -1,3 +1,11 @@
+## 👥 Grupo
+
+| | |
+|---|---|
+| 👤 | Bernardo Patriarca |
+| 👤 | Matheus Henrique Braun Nunes |
+| 👤 | Lucas Pansera |
+
 # 🔌 mqtt-nodemcu
 
 Integração entre **NodeMCU ESP8266** e um **Broker MQTT**, permitindo controle remoto de um LED físico via mensagens MQTT e monitoramento do dispositivo em tempo real.
