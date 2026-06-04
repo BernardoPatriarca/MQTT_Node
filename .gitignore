@@ -1,0 +1,15 @@
+# Credenciais reais — NUNCA subir ao GitHub
+include/config.h
+bridge/.env
+
+# PlatformIO build
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# VS Code
+.vscode/
+
+# Sistema
+.DS_Store
+Thumbs.db
